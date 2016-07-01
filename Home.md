@@ -1,1 +1,1 @@
-Welcome to the Nocilla wiki!
+Welcome to the Nocilla wiki! This is in progress and will be updated as we get time.  Feel free to contribute, more documentation is needed!
